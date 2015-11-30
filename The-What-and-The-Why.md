@@ -1,6 +1,6 @@
-**What**
-A productivity Chrome extension to bookmark a page and, more importantly, to "Read Later".
-**Why**
+**What** : A productivity Chrome extension to bookmark a page and, more importantly, to "Read Later".  
+  
+**Why**  
 Too busy to read an article/blog now ?
 Are you too lazy to read your bookmarks ?
 
